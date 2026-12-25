@@ -1,0 +1,12 @@
+/upstream/
+/checkpoints/
+/logs/
+/audit/puzzles/*.json
+/build/
+/build-*/
+/dist/
+__pycache__/
+*.pyc
+*.o
+*.rpm
+*.user

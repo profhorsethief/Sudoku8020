@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Sudoku8020
+Comment=Sudoku puzzles with photographic backgrounds
+Exec=harbour-sudoku8020
+Icon=harbour-sudoku8020
+Terminal=false
+Categories=Game;LogicGame;
+X-CallRack-Version=0.8.0
+
+[X-Sailjail]
+Permissions=
+OrganizationName=org.sudoku8020
+ApplicationName=Sudoku8020

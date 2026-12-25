@@ -1,0 +1,3 @@
+Repository: https://gitlab.com/opensudoku/opensudoku.git
+Revision: ae045dc3b1fbee67ecee065d369151949656b7ab
+Original path: app/src/main/assets/starter.txt

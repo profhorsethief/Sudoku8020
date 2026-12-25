@@ -1,0 +1,3 @@
+Repository: https://gitlab.com/opensudoku/opensudoku.git
+Revision: 86b980b0c253042924a64db8af9e264fcf5b9d4f
+Original path: app/src/main/java/org/moire/opensudoku/db/DatabaseHelper.java

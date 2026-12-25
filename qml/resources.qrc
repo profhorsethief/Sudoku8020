@@ -1,0 +1,52 @@
+<RCC>
+    <qresource prefix="/qml">
+        <file>Main.qml</file>
+        <file>components/SudokuCell.qml</file>
+    </qresource>
+    <qresource prefix="/backgrounds">
+        <file alias="mountains-01.jpg">../assets/backgrounds/mountains-01.jpg</file>
+        <file alias="new-forest-01.jpg">../assets/backgrounds/new-forest-01.jpg</file>
+        <file alias="personal-saguaro-hills.jpg">../assets/backgrounds/personal-saguaro-hills.jpg</file>
+        <file alias="personal-prairie-fence.jpg">../assets/backgrounds/personal-prairie-fence.jpg</file>
+        <file alias="personal-snowy-forest.jpg">../assets/backgrounds/personal-snowy-forest.jpg</file>
+        <file alias="personal-spring-blossoms.jpg">../assets/backgrounds/personal-spring-blossoms.jpg</file>
+        <file alias="personal-rocky-coast.jpg">../assets/backgrounds/personal-rocky-coast.jpg</file>
+        <file alias="personal-green-pasture.jpg">../assets/backgrounds/personal-green-pasture.jpg</file>
+        <file alias="personal-water-sunset.jpg">../assets/backgrounds/personal-water-sunset.jpg</file>
+        <file alias="personal-red-blossoms.jpg">../assets/backgrounds/personal-red-blossoms.jpg</file>
+        <file alias="personal-green-headland.jpg">../assets/backgrounds/personal-green-headland.jpg</file>
+        <file alias="personal-alpine-valley.jpg">../assets/backgrounds/personal-alpine-valley.jpg</file>
+        <file alias="personal-hawaiian-beach.jpg">../assets/backgrounds/personal-hawaiian-beach.jpg</file>
+        <file alias="personal-joshua-trees.jpg">../assets/backgrounds/personal-joshua-trees.jpg</file>
+        <file alias="personal-snowy-ridge.jpg">../assets/backgrounds/personal-snowy-ridge.jpg</file>
+        <file alias="personal-winter-river.jpg">../assets/backgrounds/personal-winter-river.jpg</file>
+        <file alias="personal-stormy-coast.jpg">../assets/backgrounds/personal-stormy-coast.jpg</file>
+        <file alias="personal-snowcapped-peak.jpg">../assets/backgrounds/personal-snowcapped-peak.jpg</file>
+        <file alias="personal-great-waterfall.jpg">../assets/backgrounds/personal-great-waterfall.jpg</file>
+        <file alias="personal-glacial-ice.jpg">../assets/backgrounds/personal-glacial-ice.jpg</file>
+        <file alias="personal-clouded-glacier.jpg">../assets/backgrounds/personal-clouded-glacier.jpg</file>
+        <file alias="personal-iceberg-lagoon.jpg">../assets/backgrounds/personal-iceberg-lagoon.jpg</file>
+        <file alias="personal-green-mountain-meadow.jpg">../assets/backgrounds/personal-green-mountain-meadow.jpg</file>
+        <file alias="personal-mountainside-farm.jpg">../assets/backgrounds/personal-mountainside-farm.jpg</file>
+        <file alias="personal-black-sand-coast.jpg">../assets/backgrounds/personal-black-sand-coast.jpg</file>
+        <file alias="personal-coastal-grassland.jpg">../assets/backgrounds/personal-coastal-grassland.jpg</file>
+        <file alias="personal-alpine-wildflowers.jpg">../assets/backgrounds/personal-alpine-wildflowers.jpg</file>
+        <file alias="personal-forest-canopy.jpg">../assets/backgrounds/personal-forest-canopy.jpg</file>
+        <file alias="personal-rolling-hills.jpg">../assets/backgrounds/personal-rolling-hills.jpg</file>
+        <file alias="personal-crimson-leaves.jpg">../assets/backgrounds/personal-crimson-leaves.jpg</file>
+        <file alias="personal-forest-sunbeams.jpg">../assets/backgrounds/personal-forest-sunbeams.jpg</file>
+        <file alias="personal-pebbled-shore.jpg">../assets/backgrounds/personal-pebbled-shore.jpg</file>
+        <file alias="personal-woodland-stream.jpg">../assets/backgrounds/personal-woodland-stream.jpg</file>
+        <file alias="personal-forest-renewal.jpg">../assets/backgrounds/personal-forest-renewal.jpg</file>
+        <file alias="personal-blue-lake.jpg">../assets/backgrounds/personal-blue-lake.jpg</file>
+        <file alias="personal-pink-flowers.jpg">../assets/backgrounds/personal-pink-flowers.jpg</file>
+        <file alias="personal-ocean-surf.jpg">../assets/backgrounds/personal-ocean-surf.jpg</file>
+        <file alias="personal-tropical-boardwalk.jpg">../assets/backgrounds/personal-tropical-boardwalk.jpg</file>
+        <file alias="personal-turquoise-lagoon.jpg">../assets/backgrounds/personal-turquoise-lagoon.jpg</file>
+        <file alias="personal-irish-pasture.jpg">../assets/backgrounds/personal-irish-pasture.jpg</file>
+        <file alias="personal-lone-coastal-tree.jpg">../assets/backgrounds/personal-lone-coastal-tree.jpg</file>
+    </qresource>
+    <qresource prefix="/puzzles">
+        <file alias="catalog.json">../assets/puzzles/catalog.json</file>
+    </qresource>
+</RCC>
